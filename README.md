@@ -18,6 +18,7 @@ I'm solving coding problems regularly to improve my problem-solving skills, logi
 | S.No | Problem | Concept |
 |---|---|---|
 | 01 | Majority Element | Boyer-Moore Voting Algorithm |
+| 02 | Kadane's Algorithm (Maximum Subarray) | Kadane's Algorithm |
 
 ## 🎯 Learning Goals
 
@@ -32,6 +33,7 @@ I'm solving coding problems regularly to improve my problem-solving skills, logi
 | Day | Problem Solved |
 |---|---|
 | Day 01 | Majority Element |
+| Day 02 | Maximum Subarray (Kadane's Algorithm) |
 
 I regularly update this repository with new Java solutions as I practise more DSA problems.
 
