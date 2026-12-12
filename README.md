@@ -19,7 +19,7 @@ I'm solving coding problems regularly to improve my problem-solving skills, logi
 |---|---|---|
 | 01 | Majority Element-I | Boyer-Moore Voting Algorithm |
 | 02 | Kadane's Algorithm (Maximum Subarray) | Kadane's Algorithm |
-| 02 | Majority element-II |
+| 02 | Majority element-II | Boyer-Moore Voting Algorithm|
 
 ## 🎯 Learning Goals
 
